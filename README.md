@@ -10,3 +10,4 @@ MindX_Cinema_DucTri
 
 ```# MindX-Cinema
 # MindX-Cinema
+# MindX-Cinema

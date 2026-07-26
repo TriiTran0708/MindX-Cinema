@@ -1,0 +1,15 @@
+/* Import lại toàn bộ style từ login (giữ đồng bộ) */
+@import url('login.css');
+
+/* Điều chỉnh riêng cho trang register */
+.terms {
+  margin: 6px 0 4px;
+  font-size: 13px;
+}
+.terms a {
+  color: var(--gold);
+  text-decoration: none;
+}
+.terms a:hover { text-decoration: underline; }
+
+.auth-card { margin: 4vh auto; }
